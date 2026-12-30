@@ -23,3 +23,4 @@ flowchart LR
 * **Fair Baseline Comparison:** Shares identical initial observations and total evaluation budgets between **Bayesian Optimization** and **Random Search** to isolate sample efficiency gains.
 * **Flexible Exploration–Exploitation Control:** Switches seamlessly between **EI**, **UCB**, and **PI** with live tuning of $\xi$ or $\kappa$ alongside kernel length-scale ($\ell$).
 * **Numerical Robustness:** Uses centered target values, jitter-regularized Cholesky decomposition, and pseudoinverse fallback to keep posterior variance estimates stable across low-noise regimes.
+<img width="941" height="413" alt="image" src="https://github.com/user-attachments/assets/3664b603-909c-4254-b686-7ad077cea3ad" />
